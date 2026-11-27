@@ -1,4 +1,4 @@
 import ballerina/io;
 public function main() {
-    io:println("Hello from Choreo Cloud !");
+    io:println("Hello from Choreo Cloud ! Welcome !");
 }
